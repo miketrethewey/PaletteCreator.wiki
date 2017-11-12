@@ -1,0 +1,5 @@
+<p align="center">
+MikeTrethewey's development of '''PaletteCreator''' is on hold.<br />
+<br />
+Please visit <a href="https://github.com/sosuke3/PaletteCreator/releases">Sosuke3's fork of '''PaletteCreator'''</a> for the latest releases.
+</p>
